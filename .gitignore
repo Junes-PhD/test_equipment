@@ -1,0 +1,124 @@
+# ---------------------------------------------------------------------------
+# OS / editor noise
+# ---------------------------------------------------------------------------
+.DS_Store
+._*
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# ---------------------------------------------------------------------------
+# Ghidra project state (projects are large, machine-specific, and regenerable
+# from the firmware they were built from)
+# ---------------------------------------------------------------------------
+*.gpr
+*.rep/
+*.lock
+*.lock~
+*.bak
+ghidra_projects/
+ghidra_output/
+ghidra_export/
+
+# ---------------------------------------------------------------------------
+# Vendor firmware, dumps, and binaries.
+# Raw firmware is the vendor's copyrighted work and is large; keep it local.
+# ---------------------------------------------------------------------------
+firmware/
+dumps/
+**/firmware/
+**/dumps/
+*.bin
+*.img
+*.iso
+*.rom
+*.fw
+*.hex
+*.s19
+*.srec
+*.dump
+*.elf
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.a
+*.ko
+*.apk
+*.ipa
+*.dmg
+*.pkg
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# ---------------------------------------------------------------------------
+# Captures from hardware (logic analyser, serial, USB, RF, audio)
+# ---------------------------------------------------------------------------
+captures/
+**/captures/
+*.sr
+*.vcd
+*.logicdata
+*.pcap
+*.pcapng
+*.wav
+*.bin.log
+
+# ---------------------------------------------------------------------------
+# Decompiler and disassembler output. Regenerable, often huge.
+# (Hand-written notes in NOTES.md are tracked; raw dumps of output are not.)
+# ---------------------------------------------------------------------------
+decompiled/
+**/decompiled/
+disasm/
+**/disasm/
+*.c.out
+*.dis
+
+# ---------------------------------------------------------------------------
+# Secrets, license keys, serial numbers, and device credentials
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.lic
+*.license
+license*.dat
+credentials*
+secrets*
+*.token
+serial*.txt
+
+# ---------------------------------------------------------------------------
+# Local agent / tool configuration that should not be shared
+# ---------------------------------------------------------------------------
+.claude/settings.local.json
+.claude/*.local.*
+
+# ---------------------------------------------------------------------------
+# Language tooling
+# ---------------------------------------------------------------------------
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.log
+npm-debug.log*
